@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700;800&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#E9D6F2; --bg2:#E3C9F0; --card:#F6EAFAfff;
+  --bg:#E9D6F2; --bg2:#E3C9F0; --card:#F6EAFA;
   --ink:#2C1A3D; --muted:#715B85; --line:#D7B8E6;
   --purple:#7C3AED; --purple-d:#7C3AED; --fuchsia:#D946EF; --gold:#E7B34A;
   --shadow:0 12px 40px rgba(123,45,139,.10);
@@ -222,7 +222,7 @@ button:active,a.btn:active{transform:scale(.97)}
   <section class="block reveal" style="padding-top:48px">
     <div class="tool" style="background:linear-gradient(160deg,#fff,var(--bg2));border-right:5px solid var(--gold)">
       <h3 style="font-family:'Frank Ruhl Libre',serif;font-size:30px;color:var(--purple-d)">כמה מילים לפני שמתחילים 🤍</h3>
-      <p style="margin-top:8px;font-size:16.5px">שמחתי שבחרתם לשדרג. המדריך הזה הוא לא עוד רשימה — הוא כל מה שלמדתי מעשרות שבתות חתן, ארוז ככלים שעובדים בשבילכם. תעברו על הכלים למעלה <b>לפני</b> שאתם צוללים לתוכן — הם החלק שחוסך הכי הרבה. וזכרו: שבת שהולכת לטוב מתחילה בראש שקט. אתם בידיים טובות.</p>
+      <p style="margin-top:8px;font-size:16.5px">שמחתי שבחרתם לשדרג. המדריך הזה הוא לא עוד רשימה — הוא כל מה שלמדתי מתוך הליווי השוטף של Multibrawn, ארוז ככלים שעובדים בשבילכם. תעברו על הכלים למעלה <b>לפני</b> שאתם צוללים לתוכן — הם החלק שחוסך הכי הרבה. וזכרו: שבת שהולכת לטוב מתחילה בראש שקט. אתם בידיים טובות.</p>
       <p style="margin-top:10px;font-family:'Frank Ruhl Libre',serif;font-weight:700;color:var(--purple-d)">— ערדית, Multibrawn</p>
     </div>
   </section>
@@ -279,7 +279,7 @@ button:active,a.btn:active{transform:scale(.97)}
   <section class="block reveal" id="timeline" style="padding-top:12px">
     <div class="tool">
       <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span> בונה לוח הזמנים</h3>
-      <p class="hint">הזינו את שעת הדלקת הנרות ושעת צאת השבת (לפי הלוח באזור שלכם) — ותקבלו לוח זמנים מלא לשישי, שבת ומוצ"ש.</p>
+      <p class="hint">הזינו את שעת הדלקת הנרות ושעת צאת השבת (לפי הלוח באזור שלכם) — ותקבלו לוח זמנים מלא לשישי, שבת ומוצ״ש.</p>
       <div class="row">
         <div class="inp"><label>הדלקת נרות (שישי)</label><input type="time" id="t-candle" value="17:30"></div>
         <div class="inp"><label>צאת השבת</label><input type="time" id="t-havdala" value="18:35"></div>
@@ -293,7 +293,7 @@ button:active,a.btn:active{transform:scale(.97)}
   <section class="block reveal" id="budget" style="padding-top:12px">
     <div class="tool">
       <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/><path d="M21 12a2 2 0 0 0-2-2h-3a2 2 0 0 0 0 4h3a2 2 0 0 0 2-2z"/></svg></span> מחשבון תקציב</h3>
-      <p class="hint">הזינו עלות לכל קטגוריה — נחשב סה"כ, עלות לאורח, ונראה לכם איפה הכסף הולך. נשמר אוטומטית.</p>
+      <p class="hint">הזינו עלות לכל קטגוריה — נחשב סה״כ, עלות לאורח, ונראה לכם איפה הכסף הולך. נשמר אוטומטית.</p>
       <table class="grid" id="budget-table">
         <thead><tr><th>קטגוריה</th><th style="width:150px">עלות (₪)</th></tr></thead>
         <tbody></tbody>
@@ -357,11 +357,11 @@ button:active,a.btn:active{transform:scale(.97)}
       </div>
       <div class="row" style="margin-top:12px">
         <div class="inp"><label>כשרות</label><select id="cmp-kosher"><option value="">—</option><option>מהדרין</option><option>רגילה</option><option>לבדוק</option></select></div>
-        <div class="inp"><label>מרחק מביהכ"נ</label><input type="text" id="cmp-shul" placeholder="במקום / 5 דק'…"></div>
+        <div class="inp"><label>מרחק מביהכ״נ</label><input type="text" id="cmp-shul" placeholder="במקום / 5 דק'…"></div>
         <div class="inp"><label>מה כלול / הערות</label><input type="text" id="cmp-notes" placeholder="ארוחות, ניקיון…"></div>
         <button class="btn" onclick="addVenue()">הוסף מתחם</button>
       </div>
-      <div class="out" style="overflow-x:auto"><table class="grid" id="cmp-table"><thead><tr><th>מתחם</th><th>מחיר</th><th>לאורח</th><th>כשרות</th><th>חדרים</th><th>ביהכ"נ</th><th>הערות</th><th></th></tr></thead><tbody></tbody></table></div>
+      <div class="out" style="overflow-x:auto"><table class="grid" id="cmp-table"><thead><tr><th>מתחם</th><th>מחיר</th><th>לאורח</th><th>כשרות</th><th>חדרים</th><th>ביהכ״נ</th><th>הערות</th><th></th></tr></thead><tbody></tbody></table></div>
     </div>
   </section>
 
@@ -371,7 +371,7 @@ button:active,a.btn:active{transform:scale(.97)}
       <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span> רשימת עלויות נסתרות</h3>
       <p class="hint">ההוצאות שמפתיעות אחרי החתימה. סמנו מה רלוונטי והזינו סכום — ונסכם כמה "מעל המחיר" באמת תשלמו. נשמר במכשיר.</p>
       <div class="out"><table class="grid" id="hidden-table"><thead><tr><th>סעיף</th><th>רלוונטי?</th><th>עלות משוערת (₪)</th></tr></thead><tbody></tbody></table></div>
-      <div class="callout" style="margin-top:14px;font-size:16px">סה"כ עלויות נסתרות משוער: <b id="hidden-sum">₪0</b></div>
+      <div class="callout" style="margin-top:14px;font-size:16px">סה״כ עלויות נסתרות משוער: <b id="hidden-sum">₪0</b></div>
     </div>
   </section>
 
@@ -516,7 +516,7 @@ button:active,a.btn:active{transform:scale(.97)}
       <pre>שלום [שם ספק], מאשרים את ההזמנה לשבת [תאריך]:
 • שירות: [מה סוכם]
 • שעת הגעה: [שעה]
-• מחיר סופי: [סכום] ₪ כולל מע"מ
+• מחיר סופי: [סכום] ₪ כולל מע״מ
 נא לאשר בחזרה בכתב שהפרטים נכונים. תודה!</pre></div>
 
     <div class="tpl"><div class="top"><b>הודעת ברוכים הבאים לאורחים</b><button class="copy" onclick="copyTpl(this)">העתק</button></div>
@@ -639,9 +639,9 @@ function calcTimeline(){
     ['','12:30','ארוחת צהריים'],
     ['',fmt(hav-120),'מנחה'],
     ['',fmt(hav-60),'סעודה שלישית'],
-    ['day','מוצ"ש',''],
+    ['day','מוצ״ש',''],
     ['',fmt(hav),'צאת השבת + הבדלה'],
-    ['',fmt(hav+45),'ארוחת מוצ"ש'],
+    ['',fmt(hav+45),'ארוחת מוצ״ש'],
   ];
   let h='<div class="tl">';
   rows.forEach(r=>h+=`<div class="r ${r[0]}"><span class="t">${r[1]}</span><span>${r[2]}</span></div>`);
@@ -665,7 +665,7 @@ function sumBudget(){
   const total=BUDGET_CATS.reduce((s,c)=>s+(+DB.budget[c]||0),0);
   const g=Math.max(1,+document.getElementById('b-guests').value||1);
   document.getElementById('budget-out').innerHTML=
-    `<div class="result-grid"><div class="rc"><b>${total.toLocaleString()}</b><span>סה"כ ₪</span></div>`+
+    `<div class="result-grid"><div class="rc"><b>${total.toLocaleString()}</b><span>סה״כ ₪</span></div>`+
     `<div class="rc"><b>${Math.round(total/g).toLocaleString()}</b><span>₪ לאורח</span></div></div>`;
 }
 
@@ -734,7 +734,7 @@ function renderCompare(){
 /* ---- HIDDEN COSTS ---- */
 const HIDDEN=[
   ['service','דמי שירות / מלצרים'],
-  ['vat','מע"מ (אם המחיר לפני מע"מ)'],
+  ['vat','מע״מ (אם המחיר לפני מע״מ)'],
   ['clean','ניקיון / דמי סידור'],
   ['deposit','פיקדון / דמי ביטחון'],
   ['kids','תוספת מחיר לילדים'],
